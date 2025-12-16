@@ -22,6 +22,10 @@ Sistema simples de criação de personagens RPG para aplicar os quatro pilares d
 
 - `RPGClass` abstrai o conceito genérico de uma classe de RPG
 
+## Diagrama UML
+
+![UML](umlrpg.drawio.png)
+
 ## Estrutura do Projeto
 
 ```
